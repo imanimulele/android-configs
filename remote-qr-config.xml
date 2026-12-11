@@ -2,7 +2,7 @@
 <remoteQrConfig version="1">
   <supabaseUrl>https://your-project.supabase.co</supabaseUrl>
   <supabaseAnonKey>REPLACE_WITH_EXPO_PUBLIC_SUPABASE_ANON_KEY</supabaseAnonKey>
-  <backendUrl>http://10.55.251.119:2080</backendUrl>
+  <backendUrl>https://92d1-197-186-8-160.ngrok-free.app:2080</backendUrl>
   <paymentSwitch>
     <ip>10.214.2.24</ip>
     <port>16234</port>
