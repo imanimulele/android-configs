@@ -1,0 +1,13 @@
+<paymentSwitch>
+<ip>
+<primary>posb1-pp.tpspay.com:7116</primary>
+<secondary>posb1-pp.tpspay.com:7116</secondary>
+<useSsl>Y</useSsl>
+</ip>
+<dialTimeout>35</dialTimeout>
+<sendTimeout>30</sendTimeout>
+<receiveTimeout>60</receiveTimeout>
+<useSsl>Y</useSsl>
+<mac>DUKPT</mac>
+<pinEncryption>DUKPT</pinEncryption>
+</paymentSwitch>
