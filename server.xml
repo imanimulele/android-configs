@@ -1,7 +1,7 @@
 <paymentSwitch>
 <ip>
-<primary>192.168.0.253:2080</primary>
-<secondary>192.168.0.253:2080</secondary>
+<primary>10.195.77.119:2080</primary>
+<secondary>10.195.77.119:2080</secondary>
 <useSsl>N</useSsl>
 </ip>
 <dialTimeout>35</dialTimeout>
