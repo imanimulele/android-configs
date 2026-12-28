@@ -1,6 +1,6 @@
 <paymentSwitch>
 <ip>
-<primary>10.32.114.119:2080</primary>
+<primary>192.168.0.253:2080</primary>
 <secondary>10.32.114.119:2080</secondary>
 <useSsl>N</useSsl>
 </ip>
